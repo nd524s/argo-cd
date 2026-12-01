@@ -1,7 +1,7 @@
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
-  name: finovra               # This is the name you'll see in the UI/CLI
+  name: finovra-staging               # This is the name you'll see in the UI/CLI
   namespace: argocd          # Applications always live in the argocd namespace itself
 spec:
   project: default           # Which AppProject this belongs to (default for now — the optional Running ArgoCD Safely module covers custom projects)
