@@ -19,7 +19,7 @@ spec:
     spec:
       project: default
       source:
-        repoURL: https://github.com/finovra-app/gitops.git
+        repoURL: https://github.com/nd524s/argo-cd.git
         targetRevision: main
         path: helm-chart
         helm:
